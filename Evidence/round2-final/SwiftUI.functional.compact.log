@@ -1,0 +1,11 @@
+Test Case '-[SwiftUIBenchmarkUITests.BenchmarkUITests test01InitialState]' passed (13.013 seconds).
+Test Case '-[SwiftUIBenchmarkUITests.BenchmarkUITests test02CompletedFilterAndIndependentToggle]' passed (40.399 seconds).
+Test Case '-[SwiftUIBenchmarkUITests.BenchmarkUITests test03DateScaleAndGroupDrilldown]' passed (43.929 seconds).
+Test Case '-[SwiftUIBenchmarkUITests.BenchmarkUITests test04DetailAndBackRestoresScroll]' passed (105.248 seconds).
+Test Case '-[SwiftUIBenchmarkUITests.BenchmarkUITests test05HorizontalPaging]' passed (21.331 seconds).
+Test Case '-[SwiftUIBenchmarkUITests.BenchmarkUITests test06PinchBelowThreshold]' passed (15.405 seconds).
+Test Case '-[SwiftUIBenchmarkUITests.BenchmarkUITests test07PinchCommit]' passed (20.452 seconds).
+Test Case '-[SwiftUIBenchmarkUITests.BenchmarkUITests test08PinchPreservesSelectedDay]' passed (27.595 seconds).
+Test Case '-[SwiftUIBenchmarkUITests.BenchmarkUITests test09VerticalScrollActuallyMovesContent]' passed (29.664 seconds).
+Test Case '-[SwiftUIBenchmarkUITests.BenchmarkUITests test10VariableRowHeightsAndDescriptions]' passed (25.120 seconds).
+** TEST EXECUTE SUCCEEDED **

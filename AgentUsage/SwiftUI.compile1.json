@@ -1,0 +1,21 @@
+{
+  "framework": "SwiftUI",
+  "model": "gpt-6.2-sol",
+  "reasoning_effort": "high",
+  "phase": "compile repair 1",
+  "start_utc": "2026-12-29T09:06:43.530623+00:00",
+  "finish_utc": "2026-12-29T09:07:11.540075+00:00",
+  "wall_s": 28.01,
+  "exit_code": 0,
+  "usage": [
+    {
+      "input_tokens": 130407,
+      "cached_input_tokens": 103615,
+      "cache_write_input_tokens": 0,
+      "output_tokens": 486,
+      "reasoning_output_tokens": 180
+    }
+  ],
+  "source_sha256": "34c09315844af2d615f2493e5975f97a8d0147c03dbfaafd879ddbc23e75aa86",
+  "source_lines": 529
+}

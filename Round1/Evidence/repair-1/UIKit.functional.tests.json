@@ -1,0 +1,115 @@
+{
+  "devices": [
+    {
+      "architecture": "arm64",
+      "deviceName": "Dedicated benchmark simulator",
+      "modelName": "iPhone 18 Pro",
+      "osBuildNumber": "24B8117",
+      "osVersion": "27.2",
+      "platform": "iOS Simulator"
+    }
+  ],
+  "testNodes": [
+    {
+      "children": [
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "duration": "9s",
+                  "durationInSeconds": 9.497491002082825,
+                  "name": "test01InitialState()",
+                  "nodeIdentifier": "BenchmarkUITests/test01InitialState()",
+                  "nodeIdentifierURL": "test://com.apple.xcode/Benchmark/UIKitBenchmarkUITests/BenchmarkUITests/test01InitialState",
+                  "nodeType": "Test Case",
+                  "result": "Passed"
+                },
+                {
+                  "duration": "45s",
+                  "durationInSeconds": 45.65068507194519,
+                  "name": "test02CompletedFilterAndIndependentToggle()",
+                  "nodeIdentifier": "BenchmarkUITests/test02CompletedFilterAndIndependentToggle()",
+                  "nodeIdentifierURL": "test://com.apple.xcode/Benchmark/UIKitBenchmarkUITests/BenchmarkUITests/test02CompletedFilterAndIndependentToggle",
+                  "nodeType": "Test Case",
+                  "result": "Passed"
+                },
+                {
+                  "duration": "47s",
+                  "durationInSeconds": 47.56070399284363,
+                  "name": "test03DateScaleAndGroupDrilldown()",
+                  "nodeIdentifier": "BenchmarkUITests/test03DateScaleAndGroupDrilldown()",
+                  "nodeIdentifierURL": "test://com.apple.xcode/Benchmark/UIKitBenchmarkUITests/BenchmarkUITests/test03DateScaleAndGroupDrilldown",
+                  "nodeType": "Test Case",
+                  "result": "Passed"
+                },
+                {
+                  "duration": "43s",
+                  "durationInSeconds": 43.43119394779205,
+                  "name": "test04DetailAndBackRestoresScroll()",
+                  "nodeIdentifier": "BenchmarkUITests/test04DetailAndBackRestoresScroll()",
+                  "nodeIdentifierURL": "test://com.apple.xcode/Benchmark/UIKitBenchmarkUITests/BenchmarkUITests/test04DetailAndBackRestoresScroll",
+                  "nodeType": "Test Case",
+                  "result": "Passed"
+                },
+                {
+                  "duration": "26s",
+                  "durationInSeconds": 26.632501006126404,
+                  "name": "test05HorizontalPaging()",
+                  "nodeIdentifier": "BenchmarkUITests/test05HorizontalPaging()",
+                  "nodeIdentifierURL": "test://com.apple.xcode/Benchmark/UIKitBenchmarkUITests/BenchmarkUITests/test05HorizontalPaging",
+                  "nodeType": "Test Case",
+                  "result": "Passed"
+                },
+                {
+                  "duration": "18s",
+                  "durationInSeconds": 18.141183972358704,
+                  "name": "test06PinchBelowThreshold()",
+                  "nodeIdentifier": "BenchmarkUITests/test06PinchBelowThreshold()",
+                  "nodeIdentifierURL": "test://com.apple.xcode/Benchmark/UIKitBenchmarkUITests/BenchmarkUITests/test06PinchBelowThreshold",
+                  "nodeType": "Test Case",
+                  "result": "Passed"
+                },
+                {
+                  "duration": "32s",
+                  "durationInSeconds": 32.51085102558136,
+                  "name": "test07PinchCommit()",
+                  "nodeIdentifier": "BenchmarkUITests/test07PinchCommit()",
+                  "nodeIdentifierURL": "test://com.apple.xcode/Benchmark/UIKitBenchmarkUITests/BenchmarkUITests/test07PinchCommit",
+                  "nodeType": "Test Case",
+                  "result": "Passed"
+                },
+                {
+                  "duration": "38s",
+                  "durationInSeconds": 38.221619963645935,
+                  "name": "test08PinchPreservesSelectedDay()",
+                  "nodeIdentifier": "BenchmarkUITests/test08PinchPreservesSelectedDay()",
+                  "nodeIdentifierURL": "test://com.apple.xcode/Benchmark/UIKitBenchmarkUITests/BenchmarkUITests/test08PinchPreservesSelectedDay",
+                  "nodeType": "Test Case",
+                  "result": "Passed"
+                }
+              ],
+              "name": "BenchmarkUITests",
+              "nodeIdentifierURL": "test://com.apple.xcode/Benchmark/UIKitBenchmarkUITests/BenchmarkUITests",
+              "nodeType": "Test Suite",
+              "result": "Passed"
+            }
+          ],
+          "name": "UIKitBenchmarkUITests",
+          "nodeIdentifierURL": "test://com.apple.xcode/Benchmark/UIKitBenchmarkUITests",
+          "nodeType": "UI test bundle",
+          "result": "Passed"
+        }
+      ],
+      "name": "UIKitBenchmark",
+      "nodeType": "Test Plan",
+      "result": "Passed"
+    }
+  ],
+  "testPlanConfigurations": [
+    {
+      "configurationId": "1",
+      "configurationName": "Test Scheme Action"
+    }
+  ]
+}

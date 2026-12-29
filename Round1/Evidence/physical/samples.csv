@@ -1,0 +1,61 @@
+variant,pass_order,metric_identifier,display_name,unit,sample,value
+SwiftUI,1,com.apple.dt.XCTMetric_OSSignpost-Scroll_DraggingAndDeceleration.animation.hitches.total.duration,Hitches Total Duration (Scroll_DraggingAndDeceleration),ms,1,16.669499
+SwiftUI,1,com.apple.dt.XCTMetric_OSSignpost-Scroll_DraggingAndDeceleration.animation.hitches.total.duration,Hitches Total Duration (Scroll_DraggingAndDeceleration),ms,2,16.669499
+SwiftUI,1,com.apple.dt.XCTMetric_OSSignpost-Scroll_DraggingAndDeceleration.animation.hitches.total.duration,Hitches Total Duration (Scroll_DraggingAndDeceleration),ms,3,0
+SwiftUI,1,com.apple.dt.XCTMetric_OSSignpost-Scroll_DraggingAndDeceleration.animation.hitches.total.duration,Hitches Total Duration (Scroll_DraggingAndDeceleration),ms,4,0
+SwiftUI,1,com.apple.dt.XCTMetric_OSSignpost-Scroll_DraggingAndDeceleration.animation.hitches.total.duration,Hitches Total Duration (Scroll_DraggingAndDeceleration),ms,5,16.669499
+SwiftUI,1,com.apple.dt.XCTMetric_OSSignpost-Scroll_DraggingAndDeceleration.duration,Duration (Scroll_DraggingAndDeceleration),s,1,2.47395275
+SwiftUI,1,com.apple.dt.XCTMetric_OSSignpost-Scroll_DraggingAndDeceleration.duration,Duration (Scroll_DraggingAndDeceleration),s,2,2.5076612910000002
+SwiftUI,1,com.apple.dt.XCTMetric_OSSignpost-Scroll_DraggingAndDeceleration.duration,Duration (Scroll_DraggingAndDeceleration),s,3,2.4733969580000004
+SwiftUI,1,com.apple.dt.XCTMetric_OSSignpost-Scroll_DraggingAndDeceleration.duration,Duration (Scroll_DraggingAndDeceleration),s,4,2.4905626250000004
+SwiftUI,1,com.apple.dt.XCTMetric_OSSignpost-Scroll_DraggingAndDeceleration.duration,Duration (Scroll_DraggingAndDeceleration),s,5,2.490909041
+SwiftUI,1,com.apple.dt.XCTMetric_OSSignpost-Scroll_DraggingAndDeceleration.animation.hitch.time.ratio,Hitch Time Ratio (Scroll_DraggingAndDeceleration),ms per s,1,6.73800257502897
+SwiftUI,1,com.apple.dt.XCTMetric_OSSignpost-Scroll_DraggingAndDeceleration.animation.hitch.time.ratio,Hitch Time Ratio (Scroll_DraggingAndDeceleration),ms per s,2,6.647428843518557
+SwiftUI,1,com.apple.dt.XCTMetric_OSSignpost-Scroll_DraggingAndDeceleration.animation.hitch.time.ratio,Hitch Time Ratio (Scroll_DraggingAndDeceleration),ms per s,3,0
+SwiftUI,1,com.apple.dt.XCTMetric_OSSignpost-Scroll_DraggingAndDeceleration.animation.hitch.time.ratio,Hitch Time Ratio (Scroll_DraggingAndDeceleration),ms per s,4,0
+SwiftUI,1,com.apple.dt.XCTMetric_OSSignpost-Scroll_DraggingAndDeceleration.animation.hitch.time.ratio,Hitch Time Ratio (Scroll_DraggingAndDeceleration),ms per s,5,6.692135168792209
+SwiftUI,1,com.apple.dt.XCTMetric_OSSignpost-Scroll_DraggingAndDeceleration.animation.frame.count,Frame Count (Scroll_DraggingAndDeceleration),frames,1,0
+SwiftUI,1,com.apple.dt.XCTMetric_OSSignpost-Scroll_DraggingAndDeceleration.animation.frame.count,Frame Count (Scroll_DraggingAndDeceleration),frames,2,0
+SwiftUI,1,com.apple.dt.XCTMetric_OSSignpost-Scroll_DraggingAndDeceleration.animation.frame.count,Frame Count (Scroll_DraggingAndDeceleration),frames,3,0
+SwiftUI,1,com.apple.dt.XCTMetric_OSSignpost-Scroll_DraggingAndDeceleration.animation.frame.count,Frame Count (Scroll_DraggingAndDeceleration),frames,4,0
+SwiftUI,1,com.apple.dt.XCTMetric_OSSignpost-Scroll_DraggingAndDeceleration.animation.frame.count,Frame Count (Scroll_DraggingAndDeceleration),frames,5,0
+SwiftUI,1,com.apple.dt.XCTMetric_OSSignpost-Scroll_DraggingAndDeceleration.animation.frame.rate,Frame Rate (Scroll_DraggingAndDeceleration),fps,1,84.07598114013672
+SwiftUI,1,com.apple.dt.XCTMetric_OSSignpost-Scroll_DraggingAndDeceleration.animation.frame.rate,Frame Rate (Scroll_DraggingAndDeceleration),fps,2,85.73725128173828
+SwiftUI,1,com.apple.dt.XCTMetric_OSSignpost-Scroll_DraggingAndDeceleration.animation.frame.rate,Frame Rate (Scroll_DraggingAndDeceleration),fps,3,84.90347290039062
+SwiftUI,1,com.apple.dt.XCTMetric_OSSignpost-Scroll_DraggingAndDeceleration.animation.frame.rate,Frame Rate (Scroll_DraggingAndDeceleration),fps,4,86.32587432861328
+SwiftUI,1,com.apple.dt.XCTMetric_OSSignpost-Scroll_DraggingAndDeceleration.animation.frame.rate,Frame Rate (Scroll_DraggingAndDeceleration),fps,5,85.1094970703125
+SwiftUI,1,com.apple.dt.XCTMetric_OSSignpost-Scroll_DraggingAndDeceleration.animation.hitch.number,Number of Hitches (Scroll_DraggingAndDeceleration),hitches,1,1
+SwiftUI,1,com.apple.dt.XCTMetric_OSSignpost-Scroll_DraggingAndDeceleration.animation.hitch.number,Number of Hitches (Scroll_DraggingAndDeceleration),hitches,2,1
+SwiftUI,1,com.apple.dt.XCTMetric_OSSignpost-Scroll_DraggingAndDeceleration.animation.hitch.number,Number of Hitches (Scroll_DraggingAndDeceleration),hitches,3,0
+SwiftUI,1,com.apple.dt.XCTMetric_OSSignpost-Scroll_DraggingAndDeceleration.animation.hitch.number,Number of Hitches (Scroll_DraggingAndDeceleration),hitches,4,0
+SwiftUI,1,com.apple.dt.XCTMetric_OSSignpost-Scroll_DraggingAndDeceleration.animation.hitch.number,Number of Hitches (Scroll_DraggingAndDeceleration),hitches,5,1
+UIKit,2,com.apple.dt.XCTMetric_OSSignpost-Scroll_DraggingAndDeceleration.animation.hitches.total.duration,Hitches Total Duration (Scroll_DraggingAndDeceleration),ms,1,0
+UIKit,2,com.apple.dt.XCTMetric_OSSignpost-Scroll_DraggingAndDeceleration.animation.hitches.total.duration,Hitches Total Duration (Scroll_DraggingAndDeceleration),ms,2,0
+UIKit,2,com.apple.dt.XCTMetric_OSSignpost-Scroll_DraggingAndDeceleration.animation.hitches.total.duration,Hitches Total Duration (Scroll_DraggingAndDeceleration),ms,3,0
+UIKit,2,com.apple.dt.XCTMetric_OSSignpost-Scroll_DraggingAndDeceleration.animation.hitches.total.duration,Hitches Total Duration (Scroll_DraggingAndDeceleration),ms,4,0
+UIKit,2,com.apple.dt.XCTMetric_OSSignpost-Scroll_DraggingAndDeceleration.animation.hitches.total.duration,Hitches Total Duration (Scroll_DraggingAndDeceleration),ms,5,0
+UIKit,2,com.apple.dt.XCTMetric_OSSignpost-Scroll_DraggingAndDeceleration.duration,Duration (Scroll_DraggingAndDeceleration),s,1,2.5079038750000002
+UIKit,2,com.apple.dt.XCTMetric_OSSignpost-Scroll_DraggingAndDeceleration.duration,Duration (Scroll_DraggingAndDeceleration),s,2,2.524470291
+UIKit,2,com.apple.dt.XCTMetric_OSSignpost-Scroll_DraggingAndDeceleration.duration,Duration (Scroll_DraggingAndDeceleration),s,3,2.508088083
+UIKit,2,com.apple.dt.XCTMetric_OSSignpost-Scroll_DraggingAndDeceleration.duration,Duration (Scroll_DraggingAndDeceleration),s,4,2.49143125
+UIKit,2,com.apple.dt.XCTMetric_OSSignpost-Scroll_DraggingAndDeceleration.duration,Duration (Scroll_DraggingAndDeceleration),s,5,2.5085817500000003
+UIKit,2,com.apple.dt.XCTMetric_OSSignpost-Scroll_DraggingAndDeceleration.animation.hitch.time.ratio,Hitch Time Ratio (Scroll_DraggingAndDeceleration),ms per s,1,0
+UIKit,2,com.apple.dt.XCTMetric_OSSignpost-Scroll_DraggingAndDeceleration.animation.hitch.time.ratio,Hitch Time Ratio (Scroll_DraggingAndDeceleration),ms per s,2,0
+UIKit,2,com.apple.dt.XCTMetric_OSSignpost-Scroll_DraggingAndDeceleration.animation.hitch.time.ratio,Hitch Time Ratio (Scroll_DraggingAndDeceleration),ms per s,3,0
+UIKit,2,com.apple.dt.XCTMetric_OSSignpost-Scroll_DraggingAndDeceleration.animation.hitch.time.ratio,Hitch Time Ratio (Scroll_DraggingAndDeceleration),ms per s,4,0
+UIKit,2,com.apple.dt.XCTMetric_OSSignpost-Scroll_DraggingAndDeceleration.animation.hitch.time.ratio,Hitch Time Ratio (Scroll_DraggingAndDeceleration),ms per s,5,0
+UIKit,2,com.apple.dt.XCTMetric_OSSignpost-Scroll_DraggingAndDeceleration.animation.frame.count,Frame Count (Scroll_DraggingAndDeceleration),frames,1,0
+UIKit,2,com.apple.dt.XCTMetric_OSSignpost-Scroll_DraggingAndDeceleration.animation.frame.count,Frame Count (Scroll_DraggingAndDeceleration),frames,2,0
+UIKit,2,com.apple.dt.XCTMetric_OSSignpost-Scroll_DraggingAndDeceleration.animation.frame.count,Frame Count (Scroll_DraggingAndDeceleration),frames,3,0
+UIKit,2,com.apple.dt.XCTMetric_OSSignpost-Scroll_DraggingAndDeceleration.animation.frame.count,Frame Count (Scroll_DraggingAndDeceleration),frames,4,0
+UIKit,2,com.apple.dt.XCTMetric_OSSignpost-Scroll_DraggingAndDeceleration.animation.frame.count,Frame Count (Scroll_DraggingAndDeceleration),frames,5,0
+UIKit,2,com.apple.dt.XCTMetric_OSSignpost-Scroll_DraggingAndDeceleration.animation.frame.rate,Frame Rate (Scroll_DraggingAndDeceleration),fps,1,85.72895812988281
+UIKit,2,com.apple.dt.XCTMetric_OSSignpost-Scroll_DraggingAndDeceleration.animation.frame.rate,Frame Rate (Scroll_DraggingAndDeceleration),fps,2,85.95862579345703
+UIKit,2,com.apple.dt.XCTMetric_OSSignpost-Scroll_DraggingAndDeceleration.animation.frame.rate,Frame Rate (Scroll_DraggingAndDeceleration),fps,3,85.32395935058594
+UIKit,2,com.apple.dt.XCTMetric_OSSignpost-Scroll_DraggingAndDeceleration.animation.frame.rate,Frame Rate (Scroll_DraggingAndDeceleration),fps,4,85.49302673339844
+UIKit,2,com.apple.dt.XCTMetric_OSSignpost-Scroll_DraggingAndDeceleration.animation.frame.rate,Frame Rate (Scroll_DraggingAndDeceleration),fps,5,85.30716705322266
+UIKit,2,com.apple.dt.XCTMetric_OSSignpost-Scroll_DraggingAndDeceleration.animation.hitch.number,Number of Hitches (Scroll_DraggingAndDeceleration),hitches,1,0
+UIKit,2,com.apple.dt.XCTMetric_OSSignpost-Scroll_DraggingAndDeceleration.animation.hitch.number,Number of Hitches (Scroll_DraggingAndDeceleration),hitches,2,0
+UIKit,2,com.apple.dt.XCTMetric_OSSignpost-Scroll_DraggingAndDeceleration.animation.hitch.number,Number of Hitches (Scroll_DraggingAndDeceleration),hitches,3,0
+UIKit,2,com.apple.dt.XCTMetric_OSSignpost-Scroll_DraggingAndDeceleration.animation.hitch.number,Number of Hitches (Scroll_DraggingAndDeceleration),hitches,4,0
+UIKit,2,com.apple.dt.XCTMetric_OSSignpost-Scroll_DraggingAndDeceleration.animation.hitch.number,Number of Hitches (Scroll_DraggingAndDeceleration),hitches,5,0

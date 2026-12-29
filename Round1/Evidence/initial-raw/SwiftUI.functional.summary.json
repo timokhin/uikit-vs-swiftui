@@ -1,0 +1,67 @@
+{
+  "devicesAndConfigurations": [
+    {
+      "device": {
+        "architecture": "arm64",
+        "deviceName": "Dedicated benchmark simulator",
+        "modelName": "iPhone 18 Pro",
+        "osBuildNumber": "24B8117",
+        "osVersion": "27.2",
+        "platform": "iOS Simulator"
+      },
+      "expectedFailures": 0,
+      "failedTests": 3,
+      "passedTests": 4,
+      "skippedTests": 0,
+      "testPlanConfiguration": {
+        "configurationId": "1",
+        "configurationName": "Test Scheme Action"
+      }
+    }
+  ],
+  "environmentDescription": "SwiftUIBenchmark · Built with macOS 27.3.1",
+  "expectedFailures": 0,
+  "failedTests": 3,
+  "finishTime": 1798475530.595,
+  "passedTests": 4,
+  "result": "Failed",
+  "runtimeWarnings": [],
+  "skippedTests": 0,
+  "startTime": 1798475337.962,
+  "statistics": [],
+  "testFailures": [
+    {
+      "failureText": "XCTAssertEqual failed: (\"XCTWaiterResult(rawValue: 2)\") is not equal to (\"XCTWaiterResult(rawValue: 1)\") - expected 392/1120, actual Optional(392/1 120)",
+      "targetName": "SwiftUIBenchmarkUITests",
+      "testIdentifier": 3,
+      "testIdentifierString": "BenchmarkUITests/test03DateScaleAndGroupDrilldown()",
+      "testIdentifierURL": "test://com.apple.xcode/Benchmark/SwiftUIBenchmarkUITests/BenchmarkUITests/test03DateScaleAndGroupDrilldown",
+      "testName": "test03DateScaleAndGroupDrilldown()"
+    },
+    {
+      "failureText": "XCTAssertTrue failed",
+      "targetName": "SwiftUIBenchmarkUITests",
+      "testIdentifier": 5,
+      "testIdentifierString": "BenchmarkUITests/test05HorizontalPaging()",
+      "testIdentifierURL": "test://com.apple.xcode/Benchmark/SwiftUIBenchmarkUITests/BenchmarkUITests/test05HorizontalPaging",
+      "testName": "test05HorizontalPaging()"
+    },
+    {
+      "failureText": "XCTAssertEqual failed: (\"XCTWaiterResult(rawValue: 2)\") is not equal to (\"XCTWaiterResult(rawValue: 1)\") - expected 392/1120, actual Optional(392/1 120)",
+      "targetName": "SwiftUIBenchmarkUITests",
+      "testIdentifier": 7,
+      "testIdentifierString": "BenchmarkUITests/test07PinchCommit()",
+      "testIdentifierURL": "test://com.apple.xcode/Benchmark/SwiftUIBenchmarkUITests/BenchmarkUITests/test07PinchCommit",
+      "testName": "test07PinchCommit()"
+    }
+  ],
+  "title": "Test - SwiftUIBenchmark",
+  "topInsights": [
+    {
+      "category": "Common Failures",
+      "impact": "66% of failures",
+      "text": "2 runs of 2 tests failed with XCTAssertEqual failed: (\"XCTWaiterResult(rawValue: 2)\") is not equal to (\"XCTWaiterResult(rawValue: 1)\") - expected 392/1120, actual Optional(392/1 120)"
+    }
+  ],
+  "totalTestCount": 7
+}

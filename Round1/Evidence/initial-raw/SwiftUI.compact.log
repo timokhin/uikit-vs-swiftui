@@ -1,0 +1,13 @@
+warning: Building targets in manual order is deprecated - choose Dependency Order in scheme settings instead, or set DISABLE_MANUAL_TARGET_ORDER_BUILD_WARNING in any of the targets in the current scheme to suppress this warning
+** TEST BUILD SUCCEEDED **
+Test Case '-[SwiftUIBenchmarkUITests.BenchmarkUITests test01InitialState]' passed (9.704 seconds).
+Test Case '-[SwiftUIBenchmarkUITests.BenchmarkUITests test02CompletedFilterAndIndependentToggle]' passed (37.954 seconds).
+Harness/Tests/BenchmarkUITests.swift:109: error: -[SwiftUIBenchmarkUITests.BenchmarkUITests test03DateScaleAndGroupDrilldown] : XCTAssertEqual failed: ("XCTWaiterResult(rawValue: 2)") is not equal to ("XCTWaiterResult(rawValue: 1)") - expected 392/1120, actual Optional(392/1 120)
+Test Case '-[SwiftUIBenchmarkUITests.BenchmarkUITests test03DateScaleAndGroupDrilldown]' failed (26.868 seconds).
+Test Case '-[SwiftUIBenchmarkUITests.BenchmarkUITests test04DetailAndBackRestoresScroll]' passed (58.231 seconds).
+Harness/Tests/BenchmarkUITests.swift:155: error: -[SwiftUIBenchmarkUITests.BenchmarkUITests test05HorizontalPaging] : XCTAssertTrue failed
+Test Case '-[SwiftUIBenchmarkUITests.BenchmarkUITests test05HorizontalPaging]' failed (13.131 seconds).
+Test Case '-[SwiftUIBenchmarkUITests.BenchmarkUITests test06PinchBelowThreshold]' passed (10.119 seconds).
+Harness/Tests/BenchmarkUITests.swift:177: error: -[SwiftUIBenchmarkUITests.BenchmarkUITests test07PinchCommit] : XCTAssertEqual failed: ("XCTWaiterResult(rawValue: 2)") is not equal to ("XCTWaiterResult(rawValue: 1)") - expected 392/1120, actual Optional(392/1 120)
+Test Case '-[SwiftUIBenchmarkUITests.BenchmarkUITests test07PinchCommit]' failed (14.538 seconds).
+** TEST EXECUTE FAILED **

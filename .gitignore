@@ -1,0 +1,14 @@
+.DS_Store
+**/.DS_Store
+**/xcuserdata/
+*.xcuserstate
+**/Runs/
+**/dedicated-device.txt
+**/dedicated-device-name.txt
+**/DerivedData/
+*.xcresult/
+**/__pycache__/
+*.stderr.txt
+*.env
+
+**/Demos/

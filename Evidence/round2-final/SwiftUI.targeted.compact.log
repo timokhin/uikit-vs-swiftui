@@ -1,0 +1,4 @@
+Test Case '-[SwiftUIBenchmarkUITests.BenchmarkUITests test02CompletedFilterAndIndependentToggle]' passed (47.257 seconds).
+Test Case '-[SwiftUIBenchmarkUITests.BenchmarkUITests test05HorizontalPaging]' passed (22.436 seconds).
+Test Case '-[SwiftUIBenchmarkUITests.BenchmarkUITests test09VerticalScrollActuallyMovesContent]' passed (17.716 seconds).
+** TEST EXECUTE SUCCEEDED **

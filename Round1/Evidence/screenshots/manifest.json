@@ -1,0 +1,32 @@
+[
+  {
+    "file": "repair1-before.png",
+    "original_sha256": "b4d7d652aad79123bf4f56e5011d2f6a1f40c3288ada5a51d8ee2dd9d9566b39",
+    "published_sha256": "8036e1d5b36ab1b419b69f1afe56d858a6f988e08cb839dd6f7f1a6cc4ff8b6a"
+  },
+  {
+    "file": "repair1-after.png",
+    "original_sha256": "b4d7d652aad79123bf4f56e5011d2f6a1f40c3288ada5a51d8ee2dd9d9566b39",
+    "published_sha256": "8036e1d5b36ab1b419b69f1afe56d858a6f988e08cb839dd6f7f1a6cc4ff8b6a"
+  },
+  {
+    "file": "final-before.png",
+    "original_sha256": "b4d7d652aad79123bf4f56e5011d2f6a1f40c3288ada5a51d8ee2dd9d9566b39",
+    "published_sha256": "8036e1d5b36ab1b419b69f1afe56d858a6f988e08cb839dd6f7f1a6cc4ff8b6a"
+  },
+  {
+    "file": "final-after.png",
+    "original_sha256": "3090e82e9def2fb1c8215d2ede0f10bc5c1316fd0fca226f55eea4bec88b9309",
+    "published_sha256": "cdba942e166d91c82df5b58741e2bc0d3c8d29611e897ade850e1d0d35597b5a"
+  },
+  {
+    "file": "uikit-initial.png",
+    "original_sha256": "96ff46b3dfc34ec1bb04e9f2d033bcdcbd86c0adbca575a79de088402a2a735e",
+    "published_sha256": "d1dfe2c3506ba8cc6bcca7da2acc1d5b8317574a7417a3d75423dacc77b05e48"
+  },
+  {
+    "file": "swiftui-initial-swipe-failure.png",
+    "original_sha256": "50d93abc56bb76e61be824a8598dd7e60de8a4967ad75c9dfa6ab2ca17b4312c",
+    "published_sha256": "1a3603cadd891ea4c84aede5348b3e8c3af38625715e65c9093d9c73ea67deef"
+  }
+]

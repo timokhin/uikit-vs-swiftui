@@ -1,0 +1,5 @@
+variant	phase	start_utc	end_utc	status
+SwiftUI	build	2026-12-28T16:28:48Z	2026-12-28T16:28:56Z	0
+SwiftUI	functional	2026-12-28T16:28:56Z	2026-12-28T16:32:11Z	65
+UIKit	build	2026-12-28T16:32:12Z	2026-12-28T16:32:21Z	0
+UIKit	functional	2026-12-28T16:32:21Z	2026-12-28T16:35:22Z	0

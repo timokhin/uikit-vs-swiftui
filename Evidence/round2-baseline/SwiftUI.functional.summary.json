@@ -1,0 +1,53 @@
+{
+  "devicesAndConfigurations": [
+    {
+      "device": {
+        "architecture": "arm64",
+        "deviceName": "Dedicated benchmark simulator",
+        "modelName": "iPhone 18 Pro",
+        "osBuildNumber": "24B8117",
+        "osVersion": "27.2",
+        "platform": "iOS Simulator"
+      },
+      "expectedFailures": 0,
+      "failedTests": 2,
+      "passedTests": 8,
+      "skippedTests": 0,
+      "testPlanConfiguration": {
+        "configurationId": "1",
+        "configurationName": "Test Scheme Action"
+      }
+    }
+  ],
+  "environmentDescription": "SwiftUIBenchmark \u00b7 Built with macOS 27.3.1",
+  "expectedFailures": 0,
+  "failedTests": 2,
+  "finishTime": 1798536746.415,
+  "passedTests": 8,
+  "result": "Failed",
+  "runtimeWarnings": [],
+  "skippedTests": 0,
+  "startTime": 1798536369.691,
+  "statistics": [],
+  "testFailures": [
+    {
+      "failureText": "XCTAssertEqual failed: (\"XCTWaiterResult(rawValue: 2)\") is not equal to (\"XCTWaiterResult(rawValue: 1)\") - expected 15/40, actual Optional(13/40)",
+      "targetName": "SwiftUIBenchmarkUITests",
+      "testIdentifier": 2,
+      "testIdentifierString": "BenchmarkUITests/test02CompletedFilterAndIndependentToggle()",
+      "testIdentifierURL": "test://com.apple.xcode/Benchmark/SwiftUIBenchmarkUITests/BenchmarkUITests/test02CompletedFilterAndIndependentToggle",
+      "testName": "test02CompletedFilterAndIndependentToggle()"
+    },
+    {
+      "failureText": "XCTAssertFalse failed - Horizontal swipe must not open detail",
+      "targetName": "SwiftUIBenchmarkUITests",
+      "testIdentifier": 5,
+      "testIdentifierString": "BenchmarkUITests/test05HorizontalPaging()",
+      "testIdentifierURL": "test://com.apple.xcode/Benchmark/SwiftUIBenchmarkUITests/BenchmarkUITests/test05HorizontalPaging",
+      "testName": "test05HorizontalPaging()"
+    }
+  ],
+  "title": "Test - SwiftUIBenchmark",
+  "topInsights": [],
+  "totalTestCount": 10
+}

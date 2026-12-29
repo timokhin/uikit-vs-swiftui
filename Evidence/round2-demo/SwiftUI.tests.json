@@ -1,0 +1,52 @@
+{
+  "devices": [
+    {
+      "architecture": "arm64",
+      "deviceName": "Dedicated benchmark simulator",
+      "modelName": "iPhone 18 Pro",
+      "osBuildNumber": "24B8117",
+      "osVersion": "27.2",
+      "platform": "iOS Simulator"
+    }
+  ],
+  "testNodes": [
+    {
+      "children": [
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "duration": "1m 3s",
+                  "durationInSeconds": 63.23517906665802,
+                  "name": "test11DemoInteractivePinch()",
+                  "nodeIdentifier": "BenchmarkUITests/test11DemoInteractivePinch()",
+                  "nodeIdentifierURL": "test://com.apple.xcode/Benchmark/SwiftUIBenchmarkUITests/BenchmarkUITests/test11DemoInteractivePinch",
+                  "nodeType": "Test Case",
+                  "result": "Passed"
+                }
+              ],
+              "name": "BenchmarkUITests",
+              "nodeIdentifierURL": "test://com.apple.xcode/Benchmark/SwiftUIBenchmarkUITests/BenchmarkUITests",
+              "nodeType": "Test Suite",
+              "result": "Passed"
+            }
+          ],
+          "name": "SwiftUIBenchmarkUITests",
+          "nodeIdentifierURL": "test://com.apple.xcode/Benchmark/SwiftUIBenchmarkUITests",
+          "nodeType": "UI test bundle",
+          "result": "Passed"
+        }
+      ],
+      "name": "SwiftUIBenchmark",
+      "nodeType": "Test Plan",
+      "result": "Passed"
+    }
+  ],
+  "testPlanConfigurations": [
+    {
+      "configurationId": "1",
+      "configurationName": "Test Scheme Action"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+warning: Building targets in manual order is deprecated - choose Dependency Order in scheme settings instead, or set DISABLE_MANUAL_TARGET_ORDER_BUILD_WARNING in any of the targets in the current scheme to suppress this warning
+** TEST BUILD SUCCEEDED **
+Test Case '-[UIKitBenchmarkUITests.BenchmarkUITests test01InitialState]' passed (9.752 seconds).
+Test Case '-[UIKitBenchmarkUITests.BenchmarkUITests test02CompletedFilterAndIndependentToggle]' passed (45.012 seconds).
+Test Case '-[UIKitBenchmarkUITests.BenchmarkUITests test03DateScaleAndGroupDrilldown]' passed (44.521 seconds).
+Test Case '-[UIKitBenchmarkUITests.BenchmarkUITests test04DetailAndBackRestoresScroll]' passed (27.916 seconds).
+Test Case '-[UIKitBenchmarkUITests.BenchmarkUITests test05HorizontalPaging]' passed (14.605 seconds).
+Test Case '-[UIKitBenchmarkUITests.BenchmarkUITests test06PinchBelowThreshold]' passed (12.833 seconds).
+Test Case '-[UIKitBenchmarkUITests.BenchmarkUITests test07PinchCommit]' passed (25.217 seconds).
+Test Case '-[UIKitBenchmarkUITests.BenchmarkUITests test08PinchPreservesSelectedDay]' passed (32.327 seconds).
+Test Case '-[UIKitBenchmarkUITests.BenchmarkUITests test09VerticalScrollActuallyMovesContent]' passed (18.692 seconds).
+** TEST EXECUTE SUCCEEDED **

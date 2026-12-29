@@ -1,0 +1,4 @@
+11:19  up 4 days, 11:46, 5 users, load averages: 836.33 878.34 617.90
+11:19  up 4 days, 11:46, 5 users, load averages: 822.54 872.21 624.78
+11:20  up 4 days, 11:47, 5 users, load averages: 739.69 847.01 625.62
+11:21  up 4 days, 11:48, 5 users, load averages: 612.23 781.62 620.55

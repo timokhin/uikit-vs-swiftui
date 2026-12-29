@@ -1,0 +1,11 @@
+Test Case '-[UIKitBenchmarkUITests.BenchmarkUITests test01InitialState]' passed (14.999 seconds).
+Test Case '-[UIKitBenchmarkUITests.BenchmarkUITests test02CompletedFilterAndIndependentToggle]' passed (53.547 seconds).
+Test Case '-[UIKitBenchmarkUITests.BenchmarkUITests test03DateScaleAndGroupDrilldown]' passed (54.964 seconds).
+Test Case '-[UIKitBenchmarkUITests.BenchmarkUITests test04DetailAndBackRestoresScroll]' passed (44.951 seconds).
+Test Case '-[UIKitBenchmarkUITests.BenchmarkUITests test05HorizontalPaging]' passed (25.582 seconds).
+Test Case '-[UIKitBenchmarkUITests.BenchmarkUITests test06PinchBelowThreshold]' passed (17.275 seconds).
+Test Case '-[UIKitBenchmarkUITests.BenchmarkUITests test07PinchCommit]' passed (42.522 seconds).
+Test Case '-[UIKitBenchmarkUITests.BenchmarkUITests test08PinchPreservesSelectedDay]' passed (47.533 seconds).
+Test Case '-[UIKitBenchmarkUITests.BenchmarkUITests test09VerticalScrollActuallyMovesContent]' passed (28.797 seconds).
+Test Case '-[UIKitBenchmarkUITests.BenchmarkUITests test10VariableRowHeightsAndDescriptions]' passed (25.802 seconds).
+** TEST EXECUTE SUCCEEDED **

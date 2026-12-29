@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this benchmark, please cite the repository and the version you used."
+title: "UIKit vs SwiftUI: an agentic UI benchmark"
+authors:
+  - family-names: Timokhin
+    given-names: Maxim
+repository-code: "https://github.com/timokhin/uikit-vs-swiftui"
+url: "https://github.com/timokhin/uikit-vs-swiftui"
+version: 0.1.0
+date-released: 2026-12-29
+type: software
+license: Apache-2.0
+keywords:
+  - SwiftUI
+  - UIKit
+  - agentic engineering
+  - UI testing
+  - verification

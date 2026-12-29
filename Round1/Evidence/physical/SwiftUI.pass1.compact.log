@@ -1,0 +1,62 @@
+Test Case '-[SwiftUIBenchmarkUITests.BenchmarkUITests test92MatchedScrollSignpost]' started.
+    t =     5.11s Added attachment named 'Performance warm-up before swipe'
+    t =     5.11s Swipe up "home.feed" ScrollView
+    t =     7.99s Added attachment named 'Performance warm-up after swipe'
+    t =     7.99s Checking existence of `"home.row.d00-t00" Button`
+    t =     8.09s Checking existence of `"home.row.d00-t00" Button`
+    t =     8.16s Swipe down "home.feed" ScrollView
+    t =    10.55s Checking existence of `"home.row.d00-t00" Button`
+    t =    10.87s Checking existence of `"home.row.d00-t00" Button`
+    t =    11.16s Checking existence of `"home.row.d00-t00" Button`
+    t =    11.35s Swipe up "home.feed" ScrollView
+    t =    16.09s Checking existence of `"home.row.d00-t00" Button`
+    t =    16.17s Checking existence of `"home.row.d00-t00" Button`
+    t =    16.24s Swipe down "home.feed" ScrollView
+    t =    18.93s Checking existence of `"home.row.d00-t00" Button`
+    t =    19.23s Checking existence of `"home.row.d00-t00" Button`
+    t =    19.48s Checking existence of `"home.row.d00-t00" Button`
+    t =    19.72s Swipe up "home.feed" ScrollView
+    t =    24.13s Checking existence of `"home.row.d00-t00" Button`
+    t =    24.30s Checking existence of `"home.row.d00-t00" Button`
+    t =    24.44s Swipe down "home.feed" ScrollView
+    t =    26.54s Checking existence of `"home.row.d00-t00" Button`
+    t =    26.86s Checking existence of `"home.row.d00-t00" Button`
+    t =    27.11s Checking existence of `"home.row.d00-t00" Button`
+    t =    27.35s Swipe up "home.feed" ScrollView
+    t =    31.63s Checking existence of `"home.row.d00-t00" Button`
+    t =    31.73s Checking existence of `"home.row.d00-t00" Button`
+    t =    31.81s Swipe down "home.feed" ScrollView
+    t =    34.52s Checking existence of `"home.row.d00-t00" Button`
+    t =    34.84s Checking existence of `"home.row.d00-t00" Button`
+    t =    35.10s Checking existence of `"home.row.d00-t00" Button`
+    t =    35.33s Swipe up "home.feed" ScrollView
+    t =    39.59s Checking existence of `"home.row.d00-t00" Button`
+    t =    39.76s Checking existence of `"home.row.d00-t00" Button`
+    t =    39.89s Swipe down "home.feed" ScrollView
+    t =    42.38s Checking existence of `"home.row.d00-t00" Button`
+    t =    42.68s Checking existence of `"home.row.d00-t00" Button`
+    t =    42.93s Checking existence of `"home.row.d00-t00" Button`
+    t =    43.17s Swipe up "home.feed" ScrollView
+    t =    47.44s Checking existence of `"home.row.d00-t00" Button`
+    t =    47.54s Checking existence of `"home.row.d00-t00" Button`
+    t =    47.61s Swipe down "home.feed" ScrollView
+    t =    50.15s Checking existence of `"home.row.d00-t00" Button`
+    t =    50.45s Checking existence of `"home.row.d00-t00" Button`
+    t =    50.68s Checking existence of `"home.row.d00-t00" Button`
+    t =    50.91s Swipe up "home.feed" ScrollView
+    t =    55.19s Checking existence of `"home.row.d00-t00" Button`
+    t =    55.29s Checking existence of `"home.row.d00-t00" Button`
+    t =    55.37s Swipe down "home.feed" ScrollView
+    t =    57.80s Checking existence of `"home.row.d00-t00" Button`
+    t =    58.10s Checking existence of `"home.row.d00-t00" Button`
+benchmark/Harness/Performance/Harness/Tests/BenchmarkUITests.swift:292: Test Case '-[SwiftUIBenchmarkUITests.BenchmarkUITests test92MatchedScrollSignpost]' measured [Hitches Total Duration (Scroll_DraggingAndDeceleration), ms] average: 10.002, relative standard deviation: 81.650%, values: [16.669499, 16.669499, 0.000000, 0.000000, 16.669499], performanceMetricID:com.apple.dt.XCTMetric_OSSignpost-Scroll_DraggingAndDeceleration.animation.hitches.total.duration, baselineName: "", baselineAverage: , polarity: prefers smaller, maxPercentRegression: 10.000%, maxPercentRelativeStandardDeviation: 10.000%, maxRegression: 0.000, maxStandardDeviation: 0.000
+benchmark/Harness/Performance/Harness/Tests/BenchmarkUITests.swift:292: Test Case '-[SwiftUIBenchmarkUITests.BenchmarkUITests test92MatchedScrollSignpost]' measured [Duration (Scroll_DraggingAndDeceleration), s] average: 2.487, relative standard deviation: 0.512%, values: [2.473953, 2.507661, 2.473397, 2.490563, 2.490909], performanceMetricID:com.apple.dt.XCTMetric_OSSignpost-Scroll_DraggingAndDeceleration.duration, baselineName: "", baselineAverage: , polarity: prefers smaller, maxPercentRegression: 10.000%, maxPercentRelativeStandardDeviation: 10.000%, maxRegression: 0.000, maxStandardDeviation: 0.000
+benchmark/Harness/Performance/Harness/Tests/BenchmarkUITests.swift:292: Test Case '-[SwiftUIBenchmarkUITests.BenchmarkUITests test92MatchedScrollSignpost]' measured [Hitch Time Ratio (Scroll_DraggingAndDeceleration), ms per s] average: 4.016, relative standard deviation: 81.653%, values: [6.738003, 6.647429, 0.000000, 0.000000, 6.692135], performanceMetricID:com.apple.dt.XCTMetric_OSSignpost-Scroll_DraggingAndDeceleration.animation.hitch.time.ratio, baselineName: "", baselineAverage: , polarity: prefers smaller, maxPercentRegression: 10.000%, maxPercentRelativeStandardDeviation: 10.000%, maxRegression: 0.000, maxStandardDeviation: 0.000
+benchmark/Harness/Performance/Harness/Tests/BenchmarkUITests.swift:292: Test Case '-[SwiftUIBenchmarkUITests.BenchmarkUITests test92MatchedScrollSignpost]' measured [Frame Count (Scroll_DraggingAndDeceleration), frames] average: 0.000, relative standard deviation: 0.000%, values: [0.000000, 0.000000, 0.000000, 0.000000, 0.000000], performanceMetricID:com.apple.dt.XCTMetric_OSSignpost-Scroll_DraggingAndDeceleration.animation.frame.count, baselineName: "", baselineAverage: , polarity: prefers larger, maxPercentRegression: 10.000%, maxPercentRelativeStandardDeviation: 10.000%, maxRegression: 0.000, maxStandardDeviation: 0.000
+benchmark/Harness/Performance/Harness/Tests/BenchmarkUITests.swift:292: Test Case '-[SwiftUIBenchmarkUITests.BenchmarkUITests test92MatchedScrollSignpost]' measured [Frame Rate (Scroll_DraggingAndDeceleration), fps] average: 85.230, relative standard deviation: 0.895%, values: [84.075981, 85.737251, 84.903473, 86.325874, 85.109497], performanceMetricID:com.apple.dt.XCTMetric_OSSignpost-Scroll_DraggingAndDeceleration.animation.frame.rate, baselineName: "", baselineAverage: , polarity: prefers larger, maxPercentRegression: 10.000%, maxPercentRelativeStandardDeviation: 10.000%, maxRegression: 0.000, maxStandardDeviation: 0.000
+benchmark/Harness/Performance/Harness/Tests/BenchmarkUITests.swift:292: Test Case '-[SwiftUIBenchmarkUITests.BenchmarkUITests test92MatchedScrollSignpost]' measured [Number of Hitches (Scroll_DraggingAndDeceleration), hitches] average: 0.600, relative standard deviation: 81.650%, values: [1.000000, 1.000000, 0.000000, 0.000000, 1.000000], performanceMetricID:com.apple.dt.XCTMetric_OSSignpost-Scroll_DraggingAndDeceleration.animation.hitch.number, baselineName: "", baselineAverage: , polarity: prefers smaller, maxPercentRegression: 10.000%, maxPercentRelativeStandardDeviation: 10.000%, maxRegression: 0.000, maxStandardDeviation: 0.000
+Test Case '-[SwiftUIBenchmarkUITests.BenchmarkUITests test92MatchedScrollSignpost]' passed (60.860 seconds).
+Test Suite 'BenchmarkUITests' passed at 2026-12-29 11:21:31.241.
+Test Suite 'SwiftUIBenchmarkUITests.xctest' passed at 2026-12-29 11:21:31.242.
+Test Suite 'Selected tests' passed at 2026-12-29 11:21:31.242.
+** TEST EXECUTE SUCCEEDED **

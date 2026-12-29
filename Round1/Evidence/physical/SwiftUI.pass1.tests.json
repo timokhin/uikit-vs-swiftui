@@ -1,0 +1,51 @@
+{
+  "devices": [
+    {
+      "architecture": "arm64",
+      "modelName": "iPhone 16 Pro",
+      "osBuildNumber": "24B156",
+      "osVersion": "27.2.1",
+      "platform": "iOS"
+    }
+  ],
+  "testNodes": [
+    {
+      "children": [
+        {
+          "children": [
+            {
+              "children": [
+                {
+                  "duration": "1m",
+                  "durationInSeconds": 60.85951209068298,
+                  "name": "test92MatchedScrollSignpost()",
+                  "nodeIdentifier": "BenchmarkUITests/test92MatchedScrollSignpost()",
+                  "nodeIdentifierURL": "test://com.apple.xcode/Benchmark/SwiftUIBenchmarkUITests/BenchmarkUITests/test92MatchedScrollSignpost",
+                  "nodeType": "Test Case",
+                  "result": "Passed"
+                }
+              ],
+              "name": "BenchmarkUITests",
+              "nodeIdentifierURL": "test://com.apple.xcode/Benchmark/SwiftUIBenchmarkUITests/BenchmarkUITests",
+              "nodeType": "Test Suite",
+              "result": "Passed"
+            }
+          ],
+          "name": "SwiftUIBenchmarkUITests",
+          "nodeIdentifierURL": "test://com.apple.xcode/Benchmark/SwiftUIBenchmarkUITests",
+          "nodeType": "UI test bundle",
+          "result": "Passed"
+        }
+      ],
+      "name": "SwiftUIBenchmark",
+      "nodeType": "Test Plan",
+      "result": "Passed"
+    }
+  ],
+  "testPlanConfigurations": [
+    {
+      "configurationId": "1",
+      "configurationName": "Test Scheme Action"
+    }
+  ]
+}

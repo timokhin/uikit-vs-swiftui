@@ -1,0 +1,11 @@
+warning: Building targets in manual order is deprecated - choose Dependency Order in scheme settings instead, or set DISABLE_MANUAL_TARGET_ORDER_BUILD_WARNING in any of the targets in the current scheme to suppress this warning
+** TEST BUILD SUCCEEDED **
+Test Case '-[SwiftUIBenchmarkUITests.BenchmarkUITests test01InitialState]' passed (9.730 seconds).
+Test Case '-[SwiftUIBenchmarkUITests.BenchmarkUITests test02CompletedFilterAndIndependentToggle]' passed (36.368 seconds).
+Test Case '-[SwiftUIBenchmarkUITests.BenchmarkUITests test03DateScaleAndGroupDrilldown]' passed (27.253 seconds).
+Test Case '-[SwiftUIBenchmarkUITests.BenchmarkUITests test04DetailAndBackRestoresScroll]' passed (58.261 seconds).
+Harness/Tests/BenchmarkUITests.swift:160: error: -[SwiftUIBenchmarkUITests.BenchmarkUITests test05HorizontalPaging] : XCTAssertFalse failed - Horizontal swipe must not open detail
+Test Case '-[SwiftUIBenchmarkUITests.BenchmarkUITests test05HorizontalPaging]' failed (7.324 seconds).
+Test Case '-[SwiftUIBenchmarkUITests.BenchmarkUITests test06PinchBelowThreshold]' passed (10.116 seconds).
+Test Case '-[SwiftUIBenchmarkUITests.BenchmarkUITests test07PinchCommit]' passed (19.141 seconds).
+** TEST EXECUTE FAILED **

@@ -1,0 +1,13 @@
+Test Case '-[SwiftUIBenchmarkUITests.BenchmarkUITests test01InitialState]' passed (19.161 seconds).
+Harness/Tests/BenchmarkUITests.swift:90: error: -[SwiftUIBenchmarkUITests.BenchmarkUITests test02CompletedFilterAndIndependentToggle] : XCTAssertEqual failed: ("XCTWaiterResult(rawValue: 2)") is not equal to ("XCTWaiterResult(rawValue: 1)") - expected 15/40, actual Optional(13/40)
+Test Case '-[SwiftUIBenchmarkUITests.BenchmarkUITests test02CompletedFilterAndIndependentToggle]' failed (52.856 seconds).
+Test Case '-[SwiftUIBenchmarkUITests.BenchmarkUITests test03DateScaleAndGroupDrilldown]' passed (50.255 seconds).
+Test Case '-[SwiftUIBenchmarkUITests.BenchmarkUITests test04DetailAndBackRestoresScroll]' passed (96.106 seconds).
+Harness/Tests/BenchmarkUITests.swift:160: error: -[SwiftUIBenchmarkUITests.BenchmarkUITests test05HorizontalPaging] : XCTAssertFalse failed - Horizontal swipe must not open detail
+Test Case '-[SwiftUIBenchmarkUITests.BenchmarkUITests test05HorizontalPaging]' failed (8.180 seconds).
+Test Case '-[SwiftUIBenchmarkUITests.BenchmarkUITests test06PinchBelowThreshold]' passed (11.037 seconds).
+Test Case '-[SwiftUIBenchmarkUITests.BenchmarkUITests test07PinchCommit]' passed (20.373 seconds).
+Test Case '-[SwiftUIBenchmarkUITests.BenchmarkUITests test08PinchPreservesSelectedDay]' passed (26.468 seconds).
+Test Case '-[SwiftUIBenchmarkUITests.BenchmarkUITests test09VerticalScrollActuallyMovesContent]' passed (20.348 seconds).
+Test Case '-[SwiftUIBenchmarkUITests.BenchmarkUITests test10VariableRowHeightsAndDescriptions]' passed (14.753 seconds).
+** TEST EXECUTE FAILED **

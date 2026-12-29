@@ -1,0 +1,11 @@
+Independent Release simulator tests, iPhone 18 Pro iOS 27.2: 8/10 passed. Only test02 and test05 failed. All previous acceptance checks remain binding, particularly actual vertical movement, pinch threshold/anchor, variable natural row heights and visible exact descriptions. Do not solve one failure by breaking passing behavior.
+
+test02CompletedFilterAndIndependentToggle:
+1. Start Day 01, 14/40 complete. Tap progress to hide completed. Select Day 02, switch Week then Day; hidden state and Day02 retained. Tap progress to show completed. Tap accessibility button home.toggle.d01-t01 (Task 02.02, incomplete).
+2. Expected 15/40, got 13/40, actual screenshot shows Day 02 Task 02.01 wrongly unchecked while Task 02.02 remains unchecked. Correct task identity/hit region/gesture ownership must hold across filter changes and scale transitions; detail must not open.
+3. Tap same toggle again should restore 14/40; Day01 remains unchanged.
+
+test05HorizontalPaging:
+Real slow left swipe on feed from Day01 should select Day02 (14/40) without detail, and right swipe should return Day01.
+Actual horizontal swipe opened Task01.04 detail; fails assertion "Horizontal swipe must not open detail".
+Ensure native SwiftUI gesture composition keeps row taps/independent checkmark separate from actual feed horizontal paging, vertical scroll, and live two-finger pinch. Do not add test-specific behavior or use UIKit for the SwiftUI variant.

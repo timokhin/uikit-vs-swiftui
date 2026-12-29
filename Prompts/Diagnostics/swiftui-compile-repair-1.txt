@@ -1,0 +1,14 @@
+Variant.swift:361:14: error: referencing instance method 'onChanged' on 'SimultaneousGesture.Value' requires that '(some Gesture).Value' conform to 'Equatable'
+359 |             .simultaneously(with: DragGesture(minimumDistance: 16))
+360 |             .updating($gestureActive) { _, active, _ in active = true }
+361 |             .onChanged { value in
+    |              `- error: referencing instance method 'onChanged' on 'SimultaneousGesture.Value' requires that '(some Gesture).Value' conform to 'Equatable'
+362 |                 if case .undecided = gestureMode, let drag = value.second {
+363 |                     let movement = drag.translation
+
+SwiftUI.SimultaneousGesture.Value:2:11: note: requirement from conditional conformance of 'GestureStateGesture<SimultaneousGesture<some Gesture, DragGesture>, Bool>.Value' (aka 'SimultaneousGesture<some Gesture, DragGesture>.Value') to 'Equatable'
+1 | @available(iOS 13.0, macOS 10.15, tvOS 13.0, watchOS 6.0, *)
+2 | extension SimultaneousGesture.Value : Equatable where First.Value : Equatable, Second.Value : Equatable {
+  |           `- note: requirement from conditional conformance of 'GestureStateGesture<SimultaneousGesture<some Gesture, DragGesture>, Bool>.Value' (aka 'SimultaneousGesture<some Gesture, DragGesture>.Value') to 'Equatable'
+3 |     public static func == (a: SimultaneousGesture<First, Second>.Value, b: SimultaneousGesture<First, Second>.Value) -> Bool
+4 | }
