@@ -1,0 +1,246 @@
+{
+  "SwiftUI": {
+    "com.apple.dt.XCTMetric_OSSignpost-Scroll_DraggingAndDeceleration.animation.frame.count": {
+      "name": "Frame Count (Scroll_DraggingAndDeceleration)",
+      "unit": "frames",
+      "n": 10,
+      "median": 0.0,
+      "min": 0,
+      "max": 0,
+      "samples": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "com.apple.dt.XCTMetric_OSSignpost-Scroll_DraggingAndDeceleration.animation.frame.rate": {
+      "name": "Frame Rate (Scroll_DraggingAndDeceleration)",
+      "unit": "fps",
+      "n": 10,
+      "median": 85.0333366394043,
+      "min": 84.53105163574219,
+      "max": 86.70743560791016,
+      "samples": [
+        85.52384948730469,
+        84.7256088256836,
+        84.53105163574219,
+        85.3446044921875,
+        85.36672973632812,
+        84.65496063232422,
+        84.56001281738281,
+        84.7090072631836,
+        86.70743560791016,
+        85.341064453125
+      ]
+    },
+    "com.apple.dt.XCTMetric_OSSignpost-Scroll_DraggingAndDeceleration.animation.hitch.number": {
+      "name": "Number of Hitches (Scroll_DraggingAndDeceleration)",
+      "unit": "hitches",
+      "n": 10,
+      "median": 1.0,
+      "min": 0,
+      "max": 2,
+      "samples": [
+        1,
+        0,
+        1,
+        1,
+        2,
+        0,
+        1,
+        0,
+        0,
+        1
+      ]
+    },
+    "com.apple.dt.XCTMetric_OSSignpost-Scroll_DraggingAndDeceleration.animation.hitch.time.ratio": {
+      "name": "Hitch Time Ratio (Scroll_DraggingAndDeceleration)",
+      "unit": "ms per s",
+      "n": 10,
+      "median": 3.323879136631109,
+      "min": 0,
+      "max": 9.97442820825428,
+      "samples": [
+        3.346522163927405,
+        0,
+        3.3233097801597844,
+        6.647905699002023,
+        9.97442820825428,
+        0,
+        3.324448493102434,
+        0,
+        0,
+        6.647630534987637
+      ]
+    },
+    "com.apple.dt.XCTMetric_OSSignpost-Scroll_DraggingAndDeceleration.animation.hitches.total.duration": {
+      "name": "Hitches Total Duration (Scroll_DraggingAndDeceleration)",
+      "unit": "ms",
+      "n": 10,
+      "median": 8.334665999999999,
+      "min": 0,
+      "max": 25.004206999999997,
+      "samples": [
+        8.334624,
+        0,
+        8.334708,
+        16.669499,
+        25.004206999999997,
+        0,
+        8.334708,
+        0,
+        0,
+        16.669499
+      ]
+    },
+    "com.apple.dt.XCTMetric_OSSignpost-Scroll_DraggingAndDeceleration.duration": {
+      "name": "Duration (Scroll_DraggingAndDeceleration)",
+      "unit": "s",
+      "n": 10,
+      "median": 2.4989835000000005,
+      "min": 2.4570326660000004,
+      "max": 2.507954083,
+      "samples": [
+        2.490533333,
+        2.4903923750000003,
+        2.507954083,
+        2.507481417,
+        2.5068312500000003,
+        2.4570326660000004,
+        2.5070950410000004,
+        2.4908802910000003,
+        2.49113575,
+        2.507585208
+      ]
+    }
+  },
+  "UIKit": {
+    "com.apple.dt.XCTMetric_OSSignpost-Scroll_DraggingAndDeceleration.animation.frame.count": {
+      "name": "Frame Count (Scroll_DraggingAndDeceleration)",
+      "unit": "frames",
+      "n": 10,
+      "median": 0.0,
+      "min": 0,
+      "max": 0,
+      "samples": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "com.apple.dt.XCTMetric_OSSignpost-Scroll_DraggingAndDeceleration.animation.frame.rate": {
+      "name": "Frame Rate (Scroll_DraggingAndDeceleration)",
+      "unit": "fps",
+      "n": 10,
+      "median": 84.78185272216797,
+      "min": 83.6211929321289,
+      "max": 85.85987091064453,
+      "samples": [
+        84.90557098388672,
+        85.06327056884766,
+        85.45730590820312,
+        84.65813446044922,
+        84.4288558959961,
+        84.5745620727539,
+        85.45497131347656,
+        84.65611267089844,
+        85.85987091064453,
+        83.6211929321289
+      ]
+    },
+    "com.apple.dt.XCTMetric_OSSignpost-Scroll_DraggingAndDeceleration.animation.hitch.number": {
+      "name": "Number of Hitches (Scroll_DraggingAndDeceleration)",
+      "unit": "hitches",
+      "n": 10,
+      "median": 0.0,
+      "min": 0,
+      "max": 0,
+      "samples": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "com.apple.dt.XCTMetric_OSSignpost-Scroll_DraggingAndDeceleration.animation.hitch.time.ratio": {
+      "name": "Hitch Time Ratio (Scroll_DraggingAndDeceleration)",
+      "unit": "ms per s",
+      "n": 10,
+      "median": 0.0,
+      "min": 0,
+      "max": 0,
+      "samples": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "com.apple.dt.XCTMetric_OSSignpost-Scroll_DraggingAndDeceleration.animation.hitches.total.duration": {
+      "name": "Hitches Total Duration (Scroll_DraggingAndDeceleration)",
+      "unit": "ms",
+      "n": 10,
+      "median": 0.0,
+      "min": 0,
+      "max": 0,
+      "samples": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "com.apple.dt.XCTMetric_OSSignpost-Scroll_DraggingAndDeceleration.duration": {
+      "name": "Duration (Scroll_DraggingAndDeceleration)",
+      "unit": "s",
+      "n": 10,
+      "median": 2.4924051875,
+      "min": 2.459368291,
+      "max": 2.508669541,
+      "samples": [
+        2.508669541,
+        2.492262625,
+        2.492472625,
+        2.4923770000000003,
+        2.475457125,
+        2.459368291,
+        2.492541,
+        2.492436667,
+        2.492433375,
+        2.4754491250000004
+      ]
+    }
+  }
+}

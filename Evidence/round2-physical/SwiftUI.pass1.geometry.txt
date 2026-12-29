@@ -1,0 +1,20 @@
+V2PERF app frame pt=(0.0, 0.0, 402.0, 874.0), feed viewport pt=(0.0, 263.0, 402.0, 611.0), first row Y pt=303.3333333333333
+V2PERF initial row 0 frame pt=(16.0, 303.3333333333333, 318.0, 40.33333333333337)
+V2PERF initial row 1 frame pt=(16.0, 347.6666666666667, 318.0, 62.333333333333314)
+V2PERF initial row 2 frame pt=(16.0, 410.3333333333333, 318.0, 82.33333333333337)
+V2PERF initial row 3 frame pt=(16.0, 493.0, 318.0, 102.33333333333326)
+V2PERF initial row 4 frame pt=(16.0, 595.6666666666666, 318.0, 40.33333333333337)
+V2PERF warmup start: top=home.row.d00-t00@303.3333333333333, bottom=home.row.d00-t07@785.3333333333334, first-row delta pt=0.0
+V2PERF warmup end: top=home.row.d00-t09@208.66666666666663, bottom=home.row.d00-t18@855.9999999999999, first row not in hierarchy (offscreen)
+V2PERF invocation 1 start (first invocation discarded by XCTest): top=home.row.d00-t00@303.3333333333333, bottom=home.row.d00-t07@785.3333333333334, first-row delta pt=0.0
+V2PERF invocation 1 end: top=home.row.d00-t10@254.33333333333337, bottom=home.row.d00-t18@838.9999999999999, first row not in hierarchy (offscreen)
+V2PERF invocation 2 start (first invocation discarded by XCTest): top=home.row.d00-t00@303.3333333333333, bottom=home.row.d00-t07@785.3333333333334, first-row delta pt=0.0
+V2PERF invocation 2 end: top=home.row.d00-t09@203.9999999999999, bottom=home.row.d00-t18@851.3333333333331, first row not in hierarchy (offscreen)
+V2PERF invocation 3 start (first invocation discarded by XCTest): top=home.row.d00-t00@295.3333333333333, bottom=home.row.d00-t07@777.3333333333334, first-row delta pt=8.0
+V2PERF invocation 3 end: top=home.row.d00-t09@205.33333333333326, bottom=home.row.d00-t18@852.6666666666665, first row not in hierarchy (offscreen)
+V2PERF invocation 4 start (first invocation discarded by XCTest): top=home.row.d00-t00@303.3333333333333, bottom=home.row.d00-t07@785.3333333333334, first-row delta pt=0.0
+V2PERF invocation 4 end: top=home.row.d00-t10@253.66666666666663, bottom=home.row.d00-t18@838.3333333333331, first row not in hierarchy (offscreen)
+V2PERF invocation 5 start (first invocation discarded by XCTest): top=home.row.d00-t00@303.3333333333333, bottom=home.row.d00-t07@785.3333333333334, first-row delta pt=0.0
+V2PERF invocation 5 end: top=home.row.d00-t10@253.66666666666663, bottom=home.row.d00-t18@838.3333333333331, first row not in hierarchy (offscreen)
+V2PERF invocation 6 start (first invocation discarded by XCTest): top=home.row.d00-t00@303.3333333333333, bottom=home.row.d00-t07@785.3333333333334, first-row delta pt=0.0
+V2PERF invocation 6 end: top=home.row.d00-t10@251.33333333333337, bottom=home.row.d00-t18@835.9999999999999, first row not in hierarchy (offscreen)

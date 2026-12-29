@@ -1,0 +1,20 @@
+V2PERF app frame pt=(0.0, 0.0, 402.0, 874.0), feed viewport pt=(0.0, 222.66666666666666, 402.0, 617.3333333333334), first row Y pt=266.6666666666667
+V2PERF initial row 0 frame pt=(16.0, 266.6666666666667, 318.0, 45.333333333333314)
+V2PERF initial row 1 frame pt=(16.0, 311.99999872843426, 318.0, 67.33333333333331)
+V2PERF initial row 2 frame pt=(16.0, 379.3333346048991, 318.0, 87.33333333333331)
+V2PERF initial row 3 frame pt=(16.0, 466.66667048136395, 318.0, 107.33333333333331)
+V2PERF initial row 4 frame pt=(16.0, 574.0000063578289, 318.0, 45.33333333333337)
+V2PERF warmup start: top=home.row.d00-t09@222.66666666666666, bottom=home.row.d00-t07@774.000010172526, first-row delta pt=0.0
+V2PERF warmup end: top=home.row.d00-t09@208.33334477742514, bottom=home.row.d00-t17@823.0000241597494, first-row delta pt=266.6666666666667
+V2PERF invocation 1 start (first invocation discarded by XCTest): top=home.row.d00-t09@222.66666666666666, bottom=home.row.d00-t07@774.000010172526, first-row delta pt=0.0
+V2PERF invocation 1 end: top=home.row.d00-t09@208.33334477742514, bottom=home.row.d00-t17@823.0000241597494, first-row delta pt=762.3333333333335
+V2PERF invocation 2 start (first invocation discarded by XCTest): top=home.row.d00-t09@222.66666666666666, bottom=home.row.d00-t07@774.000010172526, first-row delta pt=0.0
+V2PERF invocation 2 end: top=home.row.d00-t08@197.33334604899088, bottom=home.row.d00-t16@812.0000254313151, first row not in hierarchy (offscreen)
+V2PERF invocation 3 start (first invocation discarded by XCTest): top=home.row.d00-t09@222.66666666666666, bottom=home.row.d00-t07@774.000010172526, first-row delta pt=0.0
+V2PERF invocation 3 end: top=home.row.d00-t09@208.33334477742514, bottom=home.row.d00-t17@823.0000241597494, first-row delta pt=762.3333333333335
+V2PERF invocation 4 start (first invocation discarded by XCTest): top=home.row.d00-t09@222.66666666666666, bottom=home.row.d00-t07@774.000010172526, first-row delta pt=0.0
+V2PERF invocation 4 end: top=home.row.d00-t09@208.33334477742514, bottom=home.row.d00-t17@823.0000241597494, first-row delta pt=762.3333333333335
+V2PERF invocation 5 start (first invocation discarded by XCTest): top=home.row.d00-t09@222.66666666666666, bottom=home.row.d00-t07@774.000010172526, first-row delta pt=0.0
+V2PERF invocation 5 end: top=home.row.d00-t09@208.33334477742514, bottom=home.row.d00-t17@823.0000241597494, first-row delta pt=762.3333333333335
+V2PERF invocation 6 start (first invocation discarded by XCTest): top=home.row.d00-t09@222.66666666666666, bottom=home.row.d00-t07@774.000010172526, first-row delta pt=0.0
+V2PERF invocation 6 end: top=home.row.d00-t08@189.33334604899088, bottom=home.row.d00-t16@804.0000254313151, first-row delta pt=736.0

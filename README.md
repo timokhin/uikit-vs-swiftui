@@ -91,7 +91,7 @@ These are exploratory observations, not causal proof. High and falling Mac load,
 
 Round 2 uses 1,120 synthetic tasks with exactly 280 each of zero, one, two and three explicit description lines. UI rows must grow naturally, preserving actual filtering, navigation and gesture contracts. The new pinch addendum requires live bounded feed scaling, stable pinned controls, threshold commit and restoration under the same interaction design.
 
-Independent generation used Codex CLI (explicit same Sol/High settings), with actual usage objects from JSON telemetry; initial generation, new requirements and corrections are reported as separate phases. Cached tokens are a subset of input tokens and reasoning output is a subset of output. Subscription model usage is not an API invoice, so dollar cost is not asserted.
+Independent generation used Codex CLI (explicit same Sol/High settings), with actual usage objects from JSON telemetry; initial generation, new requirements and corrections are reported as separate phases. Cached tokens are a subset of input tokens and reasoning output is a subset of output.
 
 ### Generation and verified behavior
 
@@ -121,13 +121,31 @@ SwiftUI's pinch refinement initially failed type checking. After a compile repai
 | Total input + output | 736,185 | 739,353 |
 | Sum of agent turn wall times (s) | 517.541 | 622.467 |
 
-The totals are nearly identical, with different cache/output composition. Cache-read and reasoning-output counts are subsets, not additive. These wall times exclude harness/test execution and operator time. Actual dollar cost was not available from the subscription telemetry. See [per-phase usage](Evidence/agent-usage.csv), [baseline](Evidence/round2-baseline/) and [final functional evidence](Evidence/round2-final/).
+The totals are nearly identical, with different cache/output composition. Cache-read and reasoning-output counts are subsets, not additive. These wall times exclude harness/test execution and operator time. See [per-phase usage](Evidence/agent-usage.csv), [baseline](Evidence/round2-baseline/) and [final functional evidence](Evidence/round2-final/).
 
 ### Physical-device performance and demo
 
 Both separate demo checks passed 1/1. Actual intermediate video frames show feed scaling during the gesture, while pinned controls remain unscaled. Terminal pinch round-trip and subthreshold restoration passed. The UIKit Month progress count was partly clipped visually despite correct accessibility counts; no in-gesture reversal was verified. See [demo evidence](Evidence/round2-demo/).
 
-The ten-sample physical follow-up is pending verification. The Round 2 as-built cell geometry differs: the simulator measured 40.33/62.33/82.33/102.33 pt in SwiftUI versus 45.33/67.33/87.33/107.33 pt in UIKit (0/1/2/3 description lines). The same swipe does not necessarily exercise identical rendering work; compare the actual implementations, not the frameworks in isolation.
+The second physical batch completed on the same physical iPhone 16 Pro, iOS 27.2.1 (24B156), cable-connected, Release, four separate sessions in SwiftUI–UIKit–UIKit–SwiftUI order. Each session retained five native XCTest scrolling/deceleration signpost samples after a separate warm-up and XCTest's discarded first invocation.
+
+| Physical-device metric | SwiftUI | UIKit |
+|---|---:|---:|
+| Swipes with at least one detected hitch | 6/10 | 0/10 |
+| Total detected hitches | 7 | 0 |
+| Median hitch time ratio (ms/s) | 3.324 | 0.000 |
+| Hitch time ratio range (ms/s) | 0–9.974 | 0–0 |
+| Median Xcode-reported FPS | 85.03 | 84.78 |
+| Xcode-reported FPS range | 84.53–86.71 | 83.62–85.86 |
+| Median scroll/deceleration interval (s) | 2.499 | 2.492 |
+
+![All 20 native samples in ABBA order](Media/round2-scroll-performance.png)
+
+UIKit registered fewer scroll hitches in both rounds. Its reported FPS was not higher in Round 2; ranges overlap. All twenty system frame-count values were zero despite positive durations and FPS. Do not derive actual presented frame counts from that field.
+
+All retained samples passed matched start-position and actual displacement assertions. The as-built viewport measured 402×611 pt in SwiftUI vs 402×617.33 pt in UIKit; row heights were 40.33/62.33/82.33/102.33 pt vs 45.33/67.33/87.33/107.33 pt (0/1/2/3 description lines). The views can traverse different numbers of rows at equal travel. Host load (one-minute averages 22.10, 10.40, 7.35, 6.39) decreased; thermal state was not instrumented. ABBA reduces order effects without eliminating them. This is an implementation-specific workload comparison, not causal evidence for framework-wide superiority.
+
+See [all raw sanitized measurements and geometry](Evidence/round2-physical/), [individual observations](Evidence/round2-physical/measurements.csv) and [summary statistics](Evidence/round2-physical/statistics.json).
 
 ### Reproduce agent-token measurement
 
