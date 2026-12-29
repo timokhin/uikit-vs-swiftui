@@ -1,16 +1,13 @@
 #!/bin/bash
 # Actual isolated simulator run. Invoke only after active product workers are idle.
-# No use of unrelated user devices; explicit option permits reusing only prior benchmark-owned v1 device.
+# No use of unrelated user devices; reuse only the saved benchmark-owned simulator.
 set -euo pipefail
 cd "$(dirname "$0")"
 H="$PWD"
 runtime="com.apple.CoreSimulator.SimRuntime.iOS-27-2"
 devtype="com.apple.CoreSimulator.SimDeviceType.iPhone-18-Pro"
-v2_name="SwiftUI UIKit Agent Benchmark v2 (isolated)"
-v1_name="SwiftUI UIKit Agent Benchmark (isolated)"
-v1_record="${BENCH_V1_RECORD:-}"
-device_name="$v2_name"
-reuse_v1=0
+benchmark_name="SwiftUI UIKit Agent Benchmark v2 (isolated)"
+device_name="$benchmark_name"
 smoke=0
 anchor=1
 scroll=1
@@ -19,27 +16,20 @@ order=(SwiftUI UIKit)
 while [[ $# -gt 0 ]]; do
   case "$1" in
     --smoke) smoke=1 ;;
-    --reuse-v1-device) reuse_v1=1 ;;
     --anchor) anchor=1 ;;
     --scroll) scroll=1 ;;
     --gestures) gestures=1 ;;
     --uikit-first) order=(UIKit SwiftUI) ;;
-    --help) echo "Usage: $0 [--uikit-first] [--smoke] [--anchor] [--scroll] [--gestures] [--reuse-v1-device]"; exit 0 ;;
+    --help) echo "Usage: $0 [--uikit-first] [--smoke] [--anchor] [--scroll] [--gestures]"; exit 0 ;;
     *) echo "Unexpected option $1"; exit 2 ;;
   esac
   shift
 done
 # Choose only an exact previously saved benchmark-owned device; never substitute.
-reuse_udid=""
 if [[ -f "$H/dedicated-device.txt" ]]; then
     [[ -s "$H/dedicated-device-name.txt" ]] || { echo "Missing dedicated name record"; exit 2; }
     device_name="$(cat "$H/dedicated-device-name.txt")"
-    [[ "$device_name" == "$v2_name" || "$device_name" == "$v1_name" ]] || { echo "Unrecognized benchmark device"; exit 2; }
-    if [[ "$reuse_v1" -eq 1 && "$device_name" != "$v1_name" ]]; then echo "V2 already has a different dedicated device; stop"; exit 2; fi
-elif [[ "$reuse_v1" -eq 1 ]]; then
-    [[ -n "$v1_record" && -s "$v1_record" ]] || { echo "Set BENCH_V1_RECORD to prior benchmark device record"; exit 2; }
-    reuse_udid="$(cat "$v1_record")"
-    device_name="$v1_name"
+    [[ "$device_name" == "$benchmark_name" ]] || { echo "Unrecognized benchmark device"; exit 2; }
 fi
 mkdir -p Runs
 run="$H/Runs/$(date -u +%Y%m%dT%H%M%SZ)-$$"
@@ -66,8 +56,8 @@ assert any(x['identifier']==sys.argv[2] and x.get('isAvailable',False) and any(t
 assert any(x['identifier']==sys.argv[3] for x in d['devicetypes']), 'Exact device type not available'
 PY
 then exit 2; fi
-if [[ -f "$H/dedicated-device.txt" || -n "$reuse_udid" ]]; then
-    if [[ -n "$reuse_udid" ]]; then udid="$reuse_udid"; else udid="$(cat "$H/dedicated-device.txt")"; fi
+if [[ -f "$H/dedicated-device.txt" ]]; then
+    udid="$(cat "$H/dedicated-device.txt")"
     python3 - "$run/simulators-before.json" "$runtime" "$udid" "$device_name" "$devtype" <<'PY'
 import json,sys
 d=json.load(open(sys.argv[1]))

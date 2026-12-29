@@ -1,9 +1,0 @@
-.DS_Store
-**/.DS_Store
-**/xcuserdata/
-*.xcuserstate
-Harness/Runs/
-Harness/dedicated-device.txt
-DerivedData/
-*.xcresult/
-__pycache__/

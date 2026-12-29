@@ -10,7 +10,7 @@ runtime="com.apple.CoreSimulator.SimRuntime.iOS-27-2"
 devtype="com.apple.CoreSimulator.SimDeviceType.iPhone-18-Pro"
 [[ -s dedicated-device-name.txt ]] || { echo "Missing dedicated benchmark name record"; exit 2; }
 device_name="$(cat dedicated-device-name.txt)"
-[[ "$device_name" == "SwiftUI UIKit Agent Benchmark v2 (isolated)" || "$device_name" == "SwiftUI UIKit Agent Benchmark (isolated)" ]] || { echo "Unrecognized benchmark device"; exit 2; }
+[[ "$device_name" == "SwiftUI UIKit Agent Benchmark v2 (isolated)" ]] || { echo "Unrecognized benchmark device"; exit 2; }
 xcrun simctl list -j | python3 -c '
 import json,sys
 d=json.load(sys.stdin); r,t,n,u=sys.argv[1:]
